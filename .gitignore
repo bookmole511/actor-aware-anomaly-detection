@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research inputs, private outputs and credentials
+datasets/raw/
+datasets/generated/
+results/private/
+*.log
+*.key
+*.pem
+.env.*
